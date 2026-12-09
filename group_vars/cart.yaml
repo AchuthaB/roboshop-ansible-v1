@@ -1,0 +1,4 @@
+app_version: v4
+
+# it is a variable which is used in the playbook to set the version of the application. 
+#This variable is defined in group_vars/cart.yaml file. The value of this variable is v4. So the version of the application will be set to v4
