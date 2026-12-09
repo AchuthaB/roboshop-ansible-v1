@@ -1,0 +1,5 @@
+app_name: mongodb
+
+
+# here app_name is a variable which is used in the playbook to create ec2 instance with the name roboshop-{{ app_name }}. 
+#This variable is defined in group_vars/mongodb.yaml file. The value of this variable is mongodb. So the ec2 instance will be created with the name roboshop-mongodb
