@@ -30,7 +30,7 @@
     amazon.aws.route53:
       state: present
       zone: "{{ domain_name }}"
-      record: "{{ item.item }}.{{ domain_name }}" # mongodb.daws92s.store
+      record: "{{ item.item }}.{{ domain_name }}" # mongodb.devscps.online
       type: A
       ttl: 1
       value: "{{ item.instances[0].private_ip_address }}"
@@ -42,7 +42,7 @@
     amazon.aws.route53:
       state: present
       zone: "{{ domain_name }}"
-      record: "{{ domain_name }}" # daws92s.store points to frontend public IP
+      record: "{{ domain_name }}" # devscps.online points to frontend public IP
       type: A
       ttl: 1
       value: "{{ item.instances[0].public_ip_address }}"
