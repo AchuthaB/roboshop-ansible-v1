@@ -1,0 +1,4 @@
+mysql_root_password: RoboShop@1
+
+
+# it is a variable which is used in the playbook to set the root password for mysql server. This variable is defined in group_vars/mysql.yaml file. The value of this variable is RoboShop@1. So the root password for mysql server will be set to RoboShop@1
